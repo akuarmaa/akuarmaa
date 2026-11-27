@@ -7,7 +7,7 @@
 * **Языки:** Python, HTML/CSS
 * **Библиотеки и технологии:** Telebot (PyTelegramBotAPI)
 #### 📫 Связаться со мной:
-* Telegram: [@akuarmaa](* Telegram: [@akuarmaa](https://t.me/akuarmaa)
+* Telegram: [@akuarmaa](https://t.me/akuarmaa)
 
 <!--
 **bbdbdbxsbshh-ui/bbdbdbxsbshh-ui** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
